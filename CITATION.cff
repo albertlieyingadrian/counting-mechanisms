@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite our CVPR 2026 paper."
+title: "Understanding Counting Mechanisms in Large Language and Vision-Language Models"
+type: software
+authors:
+  - family-names: Hasani
+    given-names: Hosein
+  - family-names: Izadi
+    given-names: Amirmohammad
+  - family-names: Askari
+    given-names: Fatemeh
+  - family-names: Bagherian
+    given-names: Mobin
+  - family-names: Mohammadian
+    given-names: Sadegh
+  - family-names: Izadi
+    given-names: Mohammad
+  - family-names: Baghshah
+    given-names: Mahdieh Soleymani
+year: 2026
+repository-code: "https://github.com/mobinnbagheriann/counting-mechanisms"
+url: "https://arxiv.org/abs/2511.17699"
+doi: "10.48550/arXiv.2511.17699"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Understanding Counting Mechanisms in Large Language and Vision-Language Models"
+  authors:
+    - family-names: Hasani
+      given-names: Hosein
+    - family-names: Izadi
+      given-names: Amirmohammad
+    - family-names: Askari
+      given-names: Fatemeh
+    - family-names: Bagherian
+      given-names: Mobin
+    - family-names: Mohammadian
+      given-names: Sadegh
+    - family-names: Izadi
+      given-names: Mohammad
+    - family-names: Baghshah
+      given-names: Mahdieh Soleymani
+  conference:
+    name: "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+    abbreviation: CVPR
+  year: 2026
+  doi: "10.48550/arXiv.2511.17699"
+  url: "https://arxiv.org/abs/2511.17699"

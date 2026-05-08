@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+*.conda
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Large generated artifacts
+outputs/
+results/
+runs/
+checkpoints/
+models/
+weights/
+wandb/
+verified_multi_distance_dataset/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local data
+/data/
+/datasets/
+*.zip
+*.tar
+*.tar.gz
