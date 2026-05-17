@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
-"""Extract generated-token hidden states for correctly counted VLM images.
-
-The script scans a shape/count image tree, queries Qwen2.5-VL, and mirrors only
-true-positive examples into an output tree. Each saved example contains
-prediction metadata and a compact `embeddings.pt` bundle with generated-token
-hidden states shaped `[generated_tokens, layers, hidden_size]`.
-"""
+"""Save Qwen-VL generated-token hidden states for correctly counted images."""
 
 import argparse
 import json

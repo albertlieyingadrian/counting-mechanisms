@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Generate unverified multi-shape grid counting datasets.
-
-This is a cleaned version of the multi-shape synthetic dataset generator used
-for exploratory VLM counting experiments. It creates shape/count folders with
-matching annotation CSVs and intentionally does not run model verification.
-"""
+"""Generate multi-shape grid-counting datasets with annotation CSVs."""
 
 import argparse
 import csv

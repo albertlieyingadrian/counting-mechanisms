@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
-"""Generate and evaluate structured visual counting examples.
-
-This script corresponds to the paper's practical implication experiment: adding
-horizontal structure to an image can help a VLM distribute counting computation
-across visual regions. It creates matched unstructured, structured, and CoT
-variants, queries the model, and stores predictions plus object positions.
-"""
+"""Generate and evaluate structured visual-counting examples."""
 
 import argparse
 import csv

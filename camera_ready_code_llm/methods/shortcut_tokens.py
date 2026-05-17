@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Test separator-token shortcut effects in text counting prompts.
-
-For each prompt, the script copies the first separator token representation to
-later separator positions and measures how much the gold-count probability
-changes. It supports monotypic lists and sampled polytypic fruit lists.
-"""
+"""Measure separator-token shortcut effects in text-counting prompts."""
 
 import argparse
 import csv

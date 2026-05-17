@@ -1,12 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-"""
-CountScope Offline — Layer-Window Sliding Activation Patching
---------------------------------------------------------------
-This script performs offline activation patching by sliding an
-activation window (e.g., $3 \times 3$) across the entire visual grid.
-"""
+"""Offline CountScope patching over sliding visual-token windows."""
 
 import os
 import csv

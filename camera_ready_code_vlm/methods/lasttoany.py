@@ -1,17 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-"""
-CountScope: Activation Transfer & Probability Evaluation
---------------------------------------------------------
-This script performs activation patching by transferring hidden states from a
-source image to a target image to evaluate the model's causal interpretability.
-
-Calculates:
-- p_clean: Probability of the digit before patching.
-- p_corrupted: Probability of the digit after patching.
-- score: (p_cor_est - p_clean_est) + (p_clean_tgt - p_cor_tgt)
-"""
+"""Transfer visual activations between images and score count shifts."""
 
 import os
 import csv

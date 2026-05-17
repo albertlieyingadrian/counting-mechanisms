@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""CountScope analysis over structured visual partitions.
-
-This script patches local visual windows into a blank target image and records
-the maximum CountScope probability assigned to each row/partition count.
-"""
+"""Analyze CountScope scores across structured visual partitions."""
 
 import argparse
 import ast

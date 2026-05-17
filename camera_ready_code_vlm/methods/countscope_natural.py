@@ -1,12 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-"""
-CountScope Natural — Object-wise Activation Patching
-====================================================
-This script performs object-level activation patching for visual counting
-using multimodal LLMs (e.g., Qwen2.5-VL) on natural images (like MS-COCO).
-"""
+"""Object-wise CountScope patching for natural-image counting."""
 
 import os
 import csv

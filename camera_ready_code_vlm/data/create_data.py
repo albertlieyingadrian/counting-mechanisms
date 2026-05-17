@@ -1,15 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-"""
-Verified 12x12 Grid Dataset Generator (Multi-distance & Multi-count)
---------------------------------------------------------------------
-- Root directory will contain subfolders for each Manhattan distance (e.g. 3, 6)
-- Inside each distance folder, there will be subfolders for object counts (5..9)
-- Each (distance, count) folder contains verified samples (100% model accuracy)
-- Circles are placed in inner 10x10 region only (no borders)
-- Uses local Qwen2.5-VL model for verification
-"""
+"""Generate model-verified grid-counting datasets for synthetic circles."""
 
 import os
 import csv

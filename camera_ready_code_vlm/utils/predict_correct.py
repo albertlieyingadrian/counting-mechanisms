@@ -1,13 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-"""
-CountScope Utility — Filter Correct Predictions
-=============================================
-This script evaluates a Vision-Language Model on a counting dataset.
-If the model correctly predicts the number of objects, the image and
-its corresponding CSV data are copied to a designated "correct" directory.
-"""
+"""Filter visual-counting examples to those the model answers correctly."""
 
 import os
 import shutil

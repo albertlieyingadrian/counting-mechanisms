@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Generate and evaluate free-form apple-counting contexts.
-
-This script cleans the free-form text counting experiments used for the
-paper's natural/free-form counting analysis. It can write the dataset only, or
-also evaluate an instruction-tuned causal LM on the generated prompts.
-"""
+"""Generate and evaluate free-form text-counting contexts."""
 
 import argparse
 import csv

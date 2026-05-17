@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""CountScope patching for free-form text counting.
-
-For each source context, this script patches each source occurrence of the
-counted word into a one-word CountScope target prompt and records digit
-probabilities for downstream analysis.
-"""
+"""Patch source word activations into text CountScope prompts."""
 
 import argparse
 import csv

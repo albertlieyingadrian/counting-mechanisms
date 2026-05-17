@@ -1,7 +1,4 @@
-"""
-CountScope Online — Activation Patching for Visual Counting
------------------------------------------------------------
-"""
+"""Online CountScope patching for visual counting experiments."""
 
 import os
 import csv

@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
-"""Run last-region activation transfer sweeps for text counting.
-
-This cleans the original last-to-last and last-to-first intervention scripts
-into one configurable CLI. It patches hidden states from the final `k` source
-list region into either the final or first `k` target region and records the
-probability shift toward the count predicted by the corresponding hypothesis.
-"""
+"""Run last-region activation transfer sweeps for text counting."""
 
 import argparse
 import csv
