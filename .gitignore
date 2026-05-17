@@ -19,6 +19,7 @@ env/
 .vscode/
 
 # Large generated artifacts
+_imports/
 outputs/
 results/
 runs/
@@ -27,6 +28,7 @@ models/
 weights/
 wandb/
 verified_multi_distance_dataset/
+shapes_dataset/
 *.pt
 *.pth
 *.ckpt

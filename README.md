@@ -65,11 +65,13 @@ This repository contains the code behind those representational and causal analy
 camera_ready_code_vlm/
   data/
     create_data.py              # verified synthetic counting dataset generation
+    create_shape_data.py        # unverified multi-shape grid dataset generation
   methods/
     countscope_online.py        # online hidden-state patching
     countscope_offline.py       # offline KV-cache sliding-window patching
     countscope_natural.py       # natural-image object-wise patching
     lasttoany.py                # source-to-target count transfer
+    extract_qwenvl_embeddings.py # save generated-token hidden states for TP images
   practical/
     structured_visual_counting.py   # structured vs unstructured visual counting
     countscope_partition_analysis.py # CountScope row/partition analysis
@@ -81,6 +83,8 @@ camera_ready_code_llm/
     free_form_apples.py         # free-form text counting dataset/evaluation
   methods/
     countscope_text.py          # text CountScope patching for latent counters
+    last_region_transfer.py     # last-to-last / last-to-first text patch sweeps
+    shortcut_tokens.py          # separator-token shortcut patching tests
 
 ```
 
@@ -108,6 +112,8 @@ Each script exposes its own command-line interface for local paths, model names,
 python camera_ready_code_vlm/methods/countscope_offline.py --help
 python camera_ready_code_vlm/methods/countscope_online.py --help
 python camera_ready_code_llm/methods/countscope_text.py --help
+python camera_ready_code_llm/methods/last_region_transfer.py --help
+python camera_ready_code_llm/methods/shortcut_tokens.py --help
 ```
 
 Generated datasets, model caches, and experimental outputs are intentionally not versioned. We recommend storing them under a local directory such as `outputs/`, `results/`, or `datasets/`.

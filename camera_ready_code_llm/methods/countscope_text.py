@@ -8,6 +8,7 @@ probabilities for downstream analysis.
 
 import argparse
 import csv
+import os
 import re
 from contextlib import contextmanager
 from typing import Dict, List, Tuple
