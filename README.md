@@ -4,14 +4,22 @@ in Large Language and Vision-Language Models
 </h1>
 
 <p align="center">
-  <strong>CVPR 2026 · Official Code Release</strong>
+  Hosein Hasani<sup>*</sup> · Amirmohammad Izadi<sup>*</sup> · Fatemeh Askari<sup>*</sup> · Mobin Bagherian<sup>*</sup> · Sadegh Mohammadian
+  <br>
+  Mohammad Izadi · Mahdieh Soleymani Baghshah
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2511.17699">Paper</a> ·
+  <a href="https://cvpr.thecvf.com/virtual/2026/poster/37047">CVPR Page</a> ·
+  <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Hasani_Understanding_Counting_Mechanisms_in_Large_Language_and_Vision-Language_Models_CVPR_2026_paper.html">Paper</a> ·
   <a href="https://arxiv.org/abs/2511.17699">arXiv:2511.17699</a> ·
   <a href="LICENSE">MIT License</a>
 </p>
+
+<p align="center">
+  <strong>Official code for the CVPR 2026 paper</strong>
+</p>
+
 
 <p align="center">
   <strong>Release:</strong> <code>v0.1</code> ·
@@ -20,19 +28,6 @@ in Large Language and Vision-Language Models
 
 ---
 
-## Authors
-
-<p align="center">
-  Hosein Hasani<sup>*</sup> · Amirmohammad Izadi<sup>*</sup> · Fatemeh Askari<sup>*</sup> · Mobin Bagherian<sup>*</sup> · Sadegh Mohammadian · Mohammad Izadi · Mahdieh Soleymani Baghshah
-  <br>
-  Sharif University of Technology
-  <br>
-  <strong><sup>*</sup> Equal contribution</strong>
-</p>
-
-> **Equal contribution (<sup>*</sup>)**: Hosein Hasani, Amirmohammad Izadi, Fatemeh Askari, and Mobin Bagherian.
-
-Contact: `mobinbagherian003@gmail.com`
 
 ## Overview
 
